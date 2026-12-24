@@ -186,7 +186,7 @@ jobs:
                 </style>
                 <line class="line" pathLength="1" x1="42" y1="42" x2="478" y2="42" stroke="${colors.border}" stroke-opacity="0.7"/>
                 <text class="reveal" x="506" y="48" fill="${colors.subtle}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="5">PROFILE / ALANSLZRR</text>
-                <line class="line" pathLength="1" x1="710" y1="42" x2="1278" y2="42" stroke="${colors.border}" stroke-opacity="0.7"/>
+                <line class="line" pathLength="1" x1="774" y1="42" x2="1278" y2="42" stroke="${colors.border}" stroke-opacity="0.7"/>
 
                 <g class="reveal" style="animation-delay:100ms">
                   <text x="42" y="116" fill="${colors.text}" font-family="Georgia, 'Times New Roman', serif" font-size="42">AI Engineer</text>
@@ -207,11 +207,11 @@ jobs:
             `.trim();
 
             const stackGroups = [
-              ["AI / LLM", ["OpenAI API", "LangChain"]],
-              ["Backend & APIs", ["Python", "TypeScript", "FastAPI", "Node.js"]],
-              ["Frontend", ["Next.js", "Tailwind CSS", "shadcn/ui"]],
-              ["Cloud & Infra", ["GCP", "Docker", "Supabase", "Vercel"]],
-              ["CI / CD", ["GitHub Actions", "Cloud Run"]]
+              ["AI / LLM", ["Agents", "MCP", "RAG", "Evaluation", "OpenAI API", "LangChain"]],
+              ["ML", ["PyTorch", "scikit-learn", "XGBoost", "vLLM", "ONNX"]],
+              ["Backend", ["Python", "TypeScript", "FastAPI", "Node.js", "PostgreSQL"]],
+              ["Frontend", ["Next.js", "React", "Tailwind CSS", "shadcn/ui"]],
+              ["Infra", ["Docker", "GCP", "Cloud Run", "Supabase", "Vercel", "GitHub Actions"]]
             ];
             const stackChip = (label, x, y, active = false) => {
               const width = Math.max(82, Math.round(label.length * 8.8 + 34));
@@ -272,7 +272,7 @@ jobs:
                 </style>
                 <line x1="42" y1="28" x2="584" y2="28" stroke="${colors.border}" stroke-opacity="0.7"/>
                 <text x="612" y="34" fill="${colors.subtle}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="5">GITHUB STATS</text>
-                <line x1="736" y1="28" x2="1280" y2="28" stroke="${colors.border}" stroke-opacity="0.7"/>
+                <line x1="794" y1="28" x2="1280" y2="28" stroke="${colors.border}" stroke-opacity="0.7"/>
                 <g class="reveal">
                   <text x="42" y="72" fill="${colors.text}" font-family="Georgia, 'Times New Roman', serif" font-size="38">GitHub stats</text>
                   <text x="768" y="72" fill="${colors.text}" font-family="Georgia, 'Times New Roman', serif" font-size="32">Most used languages</text>
@@ -404,10 +404,26 @@ jobs:
               </svg>
             `.trim();
 
+            const lightPalette = {
+              "#F0F6FC": "#1F2328",
+              "#8B949E": "#59636E",
+              "#6E7681": "#6E7781",
+              "#30363D": "#B7BFC8",
+              "#21262D": "#D8DEE4",
+              "#00A3FF": "#0969DA",
+              "#7DD3FC": "#0284C7",
+              "#CBD5E1": "#64748B",
+              "#BAE6FD": "#0E7490",
+              "#93C5FD": "#3B82F6"
+            };
+            const toLight = (svg) =>
+              svg.replace(/#[0-9A-F]{6}/gi, (hex) => lightPalette[hex.toUpperCase()] || hex);
+
             fs.mkdirSync("dist/generated", { recursive: true });
-            fs.writeFileSync("dist/generated/hero.svg", heroSvg);
-            fs.writeFileSync("dist/generated/stack.svg", stackSvg);
-            fs.writeFileSync("dist/generated/stats.svg", statsSvg);
+            for (const [name, svg] of Object.entries({ hero: heroSvg, stack: stackSvg, stats: statsSvg })) {
+              fs.writeFileSync(`dist/generated/${name}.svg`, svg);
+              fs.writeFileSync(`dist/generated/${name}-light.svg`, toLight(svg));
+            }
             fs.writeFileSync("dist/generated/timeline.svg", timelineSvg);
 
       - name: Push stats to output branch
