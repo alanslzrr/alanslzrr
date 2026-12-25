@@ -414,7 +414,8 @@ jobs:
               "#7DD3FC": "#0284C7",
               "#CBD5E1": "#64748B",
               "#BAE6FD": "#0E7490",
-              "#93C5FD": "#3B82F6"
+              "#93C5FD": "#3B82F6",
+              "#64748B": "#334155"
             };
             const toLight = (svg) =>
               svg.replace(/#[0-9A-F]{6}/gi, (hex) => lightPalette[hex.toUpperCase()] || hex);
