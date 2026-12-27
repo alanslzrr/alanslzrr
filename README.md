@@ -108,16 +108,16 @@ Hybrid search combines BM25 and embeddings over 2,789 pages, and the model alway
 ### Niryo Poker Vision
 
 <p align="center">
-  <a href="https://github.com/alanslzrr/niryo-poker-vision"><img width="600" src="assets/niryo-poker-dice.webp" alt="Camera view with five poker dice detected and their faces read, followed by the robot arm picking them up one by one and grouping them."></a>
+  <a href="https://alansalazar.com/projects/niryo-poker-vision/1"><img width="600" src="assets/niryo-poker-dice.webp" alt="Camera view with five poker dice detected and their faces read, followed by the robot arm picking them up one by one and grouping them."></a>
 </p>
 
 **A robot arm that reads poker dice, names the hand and sorts them.**
 
-OpenCV finds the workspace and the dice, and a compact neural network reads each face in about 0.3 ms. The arm looks at the workspace again before every pick, so each grip uses a fresh position.
+OpenCV finds the workspace and the dice, and a compact neural network reads each face in about 0.3 ms. The arm looks at the workspace again before every pick, so each grip uses a fresh position. Niryo, the maker of the robot, features the project as a tutorial on [Niryo Academy](https://academy.niryo.com/mod/data/view.php?d=7&rid=72).
 
 `Python` `OpenCV` `PyTorch` `ONNX Runtime` `PyNiryo` `NumPy`
 
-[Code](https://github.com/alanslzrr/niryo-poker-vision)
+[Presentation](https://alansalazar.com/projects/niryo-poker-vision/1) · [Niryo Academy](https://academy.niryo.com/mod/data/view.php?d=7&rid=72) · [Code](https://github.com/alanslzrr/niryo-poker-vision)
 
 ---
 
