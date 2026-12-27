@@ -117,7 +117,7 @@ OpenCV finds the workspace and the dice, and a compact neural network reads each
 
 `Python` `OpenCV` `PyTorch` `ONNX Runtime` `PyNiryo` `NumPy`
 
-[Presentation](https://alansalazar.com/projects/niryo-poker-vision/1) · [Niryo Academy](https://academy.niryo.com/mod/data/view.php?d=7&rid=72) · [Code](https://github.com/alanslzrr/niryo-poker-vision)
+[Presentation](https://alansalazar.com/projects/niryo-poker-vision/1) · [Code](https://github.com/alanslzrr/niryo-poker-vision)
 
 ---
 
