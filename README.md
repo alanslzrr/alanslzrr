@@ -76,7 +76,7 @@ A language model fills in the form, the user reviews it and XGBoost sets the pri
 ### iRobot Create 3 Navigation
 
 <p align="center">
-  <a href="https://alansalazar.com/projects/robot-create-3/1"><picture><source media="(prefers-color-scheme: light)" srcset="assets/create3-navigation-light.webp"><img width="600" src="assets/create3-navigation-dark.webp" alt="Three-dimensional replay of a logged run. The robot heads for a waypoint, detects an obstacle, turns away from it and returns to its course, while a chart shows the detections and the repulsion."></picture></a>
+  <a href="https://alansalazar.com/projects/robot-create-3/1"><picture><source media="(prefers-color-scheme: light)" srcset="assets/create3-avoidance-light.webp"><img width="600" src="assets/create3-avoidance-dark.webp" alt="Simulation of the controller in three dimensions. The robot detects a cylinder next to its path, curves around it and reaches the goal, while a chart shows the detections and the repulsion."></picture></a>
 </p>
 
 **Name a destination and the robot drives there, steering around obstacles.**
