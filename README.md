@@ -13,14 +13,14 @@
 
 ### Quality audit and management tool
 
-Checks calibration certificates before they are approved, against customer requirements, the laboratory's accredited scope and the manufacturer's tolerances. Technicians fix errors while the job is still fresh, and reviewers decide with the evidence in front of them. [Case study](https://alansalazar.com/projects/validation-orchestrator/1)<br>
+Checks calibration certificates before they are approved, against customer requirements, the laboratory's accredited scope and the manufacturer's tolerances. Technicians fix errors while the job is still fresh, and reviewers decide with the evidence in front of them. [Presentation](https://alansalazar.com/projects/validation-orchestrator/1)<br>
 `Python` `Node.js` `Next.js` `TypeScript` `PostgreSQL` `MCP` `Google Cloud Run`
 
 ---
 
 ### Quoting tool
 
-Turns customer messages, PDFs, photos and spreadsheets into priced quotes in the ERP. It finds the right calibration service for each instrument, and the sales team works from a web app or a chat assistant. [Case study](https://alansalazar.com/projects/quote-agent/1)<br>
+Turns customer messages, PDFs, photos and spreadsheets into priced quotes in the ERP. It finds the right calibration service for each instrument, and the sales team works from a web app or a chat assistant. [Presentation](https://alansalazar.com/projects/quote-agent/1)<br>
 `Python` `FastAPI` `Next.js` `TypeScript` `PostgreSQL` `MCP` `Google Cloud Run`
 
 ## Selected projects
@@ -37,7 +37,7 @@ A digital twin reproduces the vLLM scheduler step by step, compares both configu
 
 `Python` `vLLM` `MLX` `FastAPI` `Next.js` `TypeScript` `Prometheus` `SQLite` `three.js`
 
-[Live demo](https://alanslzrr.github.io/llm-inference-twin/) · [Case study](https://alansalazar.com/projects/llm-inference-twin/1) · [Code](https://github.com/alanslzrr/llm-inference-twin)
+[Live demo](https://alanslzrr.github.io/llm-inference-twin/) · [Presentation](https://alansalazar.com/projects/llm-inference-twin/1) · [Code](https://github.com/alanslzrr/llm-inference-twin)
 
 ---
 
@@ -53,7 +53,7 @@ The agent combines routes, departures, alerts, weather, bikes and parking throug
 
 `TypeScript` `Next.js` `eve` `MCP` `PostgreSQL` `PostGIS` `OpenTripPlanner` `Docker`
 
-[Case study](https://alansalazar.com/projects/mobai/1) · [Code](https://github.com/alanslzrr/digital-twin-conversational-mobility)
+[Presentation](https://alansalazar.com/projects/mobai/1) · [Code](https://github.com/alanslzrr/digital-twin-conversational-mobility)
 
 ---
 
@@ -69,14 +69,14 @@ A language model fills in the form, the user reviews it and XGBoost sets the pri
 
 `Python` `XGBoost` `SHAP` `scikit-learn` `FastAPI` `Next.js` `TypeScript` `PostgreSQL` `Ollama` `three.js`
 
-[Live demo](https://alanslzrr.github.io/hedonix/) · [Case study](https://alansalazar.com/projects/hedonix/1) · [Code](https://github.com/alanslzrr/hedonix)
+[Live demo](https://alanslzrr.github.io/hedonix/) · [Presentation](https://alansalazar.com/projects/hedonix/1) · [Code](https://github.com/alanslzrr/hedonix)
 
 ---
 
 ### iRobot Create 3 Navigation
 
 <p align="center">
-  <a href="https://alansalazar.com/projects/robot-create-3/1"><picture><source media="(prefers-color-scheme: light)" srcset="assets/create3-navigation-light.webp"><img width="600" src="assets/create3-navigation-dark.webp" alt="Three-dimensional replay of a logged run. The robot heads for a waypoint, detects an obstacle, turns away from it and returns to its course, while a chart shows the detections and the repulsion."></picture></a>
+  <a href="https://alansalazar.com/projects/robot-create-3/1"><picture><source media="(prefers-color-scheme: light)" srcset="assets/create3-avoidance-light.webp"><img width="600" src="assets/create3-avoidance-dark.webp" alt="Simulation of the controller in three dimensions. The robot detects a cylinder next to its path, curves around it and reaches the goal, while a chart shows the detections and the repulsion."></picture></a>
 </p>
 
 **Name a destination and the robot drives there, steering around obstacles.**
@@ -108,20 +108,20 @@ Hybrid search combines BM25 and embeddings over 2,789 pages, and the model alway
 ### Niryo Poker Vision
 
 <p align="center">
-  <a href="https://github.com/alanslzrr/niryo-poker-vision"><img width="600" src="assets/niryo-poker-dice.webp" alt="Camera view with five poker dice detected and their faces read, followed by the robot arm picking them up one by one and grouping them."></a>
+  <a href="https://alansalazar.com/projects/niryo-poker-vision/1"><img width="600" src="assets/niryo-poker-dice.webp" alt="Camera view with five poker dice detected and their faces read, followed by the robot arm picking them up one by one and grouping them."></a>
 </p>
 
 **A robot arm that reads poker dice, names the hand and sorts them.**
 
-OpenCV finds the workspace and the dice, and a compact neural network reads each face in about 0.3 ms. The arm looks at the workspace again before every pick, so each grip uses a fresh position.
+OpenCV finds the workspace and the dice, and a compact neural network reads each face in about 0.3 ms. The arm looks at the workspace again before every pick, so each grip uses a fresh position. The project is published as a tutorial on [Niryo Academy](https://academy.niryo.com/mod/data/view.php?d=7&rid=72), the learning platform of the robot's maker.
 
 `Python` `OpenCV` `PyTorch` `ONNX Runtime` `PyNiryo` `NumPy`
 
-[Code](https://github.com/alanslzrr/niryo-poker-vision)
+[Presentation](https://alansalazar.com/projects/niryo-poker-vision/1) · [Niryo Academy](https://academy.niryo.com/mod/data/view.php?d=7&rid=72) · [Code](https://github.com/alanslzrr/niryo-poker-vision)
 
 ---
 
 ## More work
 
-- [Financial Intelligence Lab](https://github.com/alanslzrr/financial-intelligence-lab): monthly portfolio plans from news, forecasts and momentum, with a constraint solver that keeps every portfolio within its limits. `PyTorch` `FinBERT` `OR-Tools` `FastAPI` `Next.js`
+- [Financial Intelligence Lab](https://github.com/alanslzrr/financial-intelligence-lab): monthly portfolio plans from news, forecasts and momentum, with a constraint solver that keeps every portfolio within its limits. [Presentation](https://alansalazar.com/projects/financial-intelligence-lab/1) `PyTorch` `FinBERT` `OR-Tools` `FastAPI` `Next.js`
 - [Local Agent Harness](https://github.com/alanslzrr/intelligent-systems-coursework/tree/main/interactive-systems/local-agent-harness): an agent loop written from scratch that lets a 2B model manage your notes on a laptop CPU. `Python` `llama.cpp` `Docker`
