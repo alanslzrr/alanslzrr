@@ -11,12 +11,12 @@
 
 ## Systems I built at Phoenix Calibration
 
-### Iris
+### Quality audit and management tool
 
 Checks calibration certificates before they are approved, against customer requirements, the laboratory's accredited scope and the manufacturer's tolerances. Technicians fix errors while the job is still fresh, and reviewers decide with the evidence in front of them. [Case study](https://alansalazar.com/projects/validation-orchestrator/1)<br>
 `Python` `Node.js` `Next.js` `TypeScript` `PostgreSQL` `MCP` `Google Cloud Run`
 
-### Quote Assistant
+### Quoting tool
 
 Turns customer messages, PDFs, photos and spreadsheets into priced quotes in the ERP. It finds the right calibration service for each instrument, and the sales team works from a web app or a chat assistant. [Case study](https://alansalazar.com/projects/quote-agent/1)<br>
 `Python` `FastAPI` `Next.js` `TypeScript` `PostgreSQL` `MCP` `Google Cloud Run`
