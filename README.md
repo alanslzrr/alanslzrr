@@ -113,7 +113,7 @@ Hybrid search combines BM25 and embeddings over 2,789 pages, and the model alway
 
 **A robot arm that reads poker dice, names the hand and sorts them.**
 
-OpenCV finds the workspace and the dice, and a compact neural network reads each face in about 0.3 ms. The arm looks at the workspace again before every pick, so each grip uses a fresh position. Niryo, the maker of the robot, features the project as a tutorial on [Niryo Academy](https://academy.niryo.com/mod/data/view.php?d=7&rid=72).
+OpenCV finds the workspace and the dice, and a compact neural network reads each face in about 0.3 ms. The arm looks at the workspace again before every pick, so each grip uses a fresh position. The project is published as a tutorial on [Niryo Academy](https://academy.niryo.com/mod/data/view.php?d=7&rid=72), the learning platform of the robot's maker.
 
 `Python` `OpenCV` `PyTorch` `ONNX Runtime` `PyNiryo` `NumPy`
 
