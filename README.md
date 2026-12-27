@@ -81,7 +81,7 @@ A language model fills in the form, the user reviews it and XGBoost sets the pri
 
 **Name a destination and the robot drives there, steering around obstacles.**
 
-It navigates with the robot's own infrared sensors and wheel odometry, without a laser scanner. Dijkstra plans the route over a map of the building, calibrated potential fields keep it clear of obstacles, and voice commands reach the robot through MCP tools. On an 11.7 m circuit, seven of nine logged runs passed every waypoint and ended within 10.4 cm of the final goal.
+**The goal attracts, obstacles repel.** The potential-field algorithm uses only the robot's own sensors: seven infrared readings become a force that pushes it away from each obstacle, and wheel odometry keeps it heading for the goal. Dijkstra plans the route over a map of the building, and voice commands reach the robot through MCP tools. On an 11.7 m circuit, seven of nine logged runs passed every waypoint and ended within 10.4 cm of the final goal.
 
 `Python` `iRobot Create 3 SDK` `Bluetooth LE` `MCP` `FastAPI` `WebSockets` `NumPy` `pandas`
 
@@ -117,7 +117,7 @@ OpenCV finds the workspace and the dice, and a compact neural network reads each
 
 `Python` `OpenCV` `PyTorch` `ONNX Runtime` `PyNiryo` `NumPy`
 
-[Presentation](https://alansalazar.com/projects/niryo-poker-vision/1) · [Niryo Academy](https://academy.niryo.com/mod/data/view.php?d=7&rid=72) · [Code](https://github.com/alanslzrr/niryo-poker-vision)
+[Presentation](https://alansalazar.com/projects/niryo-poker-vision/1) · [Code](https://github.com/alanslzrr/niryo-poker-vision)
 
 ---
 
