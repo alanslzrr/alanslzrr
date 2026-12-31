@@ -35,7 +35,7 @@ See both in detail on [my portfolio](https://alansalazar.com/#work).
 
 **See how a configuration change will affect an LLM service before restarting it.**
 
-A digital twin reproduces the vLLM scheduler step by step, compares both configurations on the same traffic and recommends the faster one. With real Azure traces, its predictions of P95 time to first token stayed within 10.2% of the measured value. The simulator also runs live in the browser.
+A digital twin reproduces the vLLM scheduler step by step, compares both configurations on the same traffic and recommends the faster one. With real Azure traces and the request schedule known in advance, its predictions of P95 time to first token stayed within 10.2% of the measured value. The forecast that only sees past traffic did not meet the 15% error limit. The simulator also runs in the browser.
 
 `Python` `vLLM` `MLX` `FastAPI` `Next.js` `TypeScript` `Prometheus` `SQLite` `three.js`
 
