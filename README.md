@@ -9,9 +9,7 @@
   <a href="https://alansalazar.com"><b>Portfolio</b></a> · <a href="https://linkedin.com/in/alanslzr"><b>LinkedIn</b></a>
 </p>
 
-## Systems I built at Phoenix Calibration
-
-See both in detail on [my portfolio](https://alansalazar.com/#work).
+## Systems I built
 
 ### Quality audit and management tool
 
@@ -24,6 +22,8 @@ Checks calibration certificates before they are approved, against customer requi
 
 Turns customer messages, PDFs, photos and spreadsheets into priced quotes in the ERP. It finds the right calibration service for each instrument, and the sales team works from a web app or a chat assistant.<br>
 `Python` `FastAPI` `Next.js` `TypeScript` `PostgreSQL` `MCP` `Google Cloud Run`
+
+See both in detail on [my portfolio](https://alansalazar.com/#work).
 
 ## Selected projects
 
